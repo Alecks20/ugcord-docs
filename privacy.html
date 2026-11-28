@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · ugcord</title>
-<meta name="description" content="Privacy policy for ugcord, a self-hosted Fluxer instance operated by ugdc.">
+<meta name="description" content="Privacy policy for ugcord, a self-hosted Fluxer instance operated by ugnet.">
 <style>
   :root {
     --bg: #ffffff;
@@ -43,7 +43,7 @@
   }
   h2 {
     font-size: 1.1rem;
-    margin: 44px 0 10px;
+    margin: 40px 0 10px;
     letter-spacing: -0.01em;
   }
   p, ul { margin: 0 0 16px; }
@@ -51,7 +51,6 @@
   li { margin-bottom: 6px; }
   li::marker { color: var(--muted); }
   a { color: var(--accent); text-underline-offset: 3px; }
-  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
   .meta {
     color: var(--muted);
     font-size: 0.9rem;
@@ -59,10 +58,6 @@
     margin-bottom: 28px;
   }
   .meta strong { color: var(--fg); font-weight: 600; }
-  .sub {
-    font-weight: 600;
-    margin: 24px 0 8px;
-  }
   footer {
     margin-top: 56px;
     padding-top: 20px;
@@ -79,113 +74,58 @@
 
 <div class="meta">
   <strong>Platform:</strong> ugcord (a self-hosted Fluxer instance)<br>
-  <strong>Operator:</strong> ugdc (operated by @alecks)<br>
+  <strong>Operator:</strong> ugnet (operated by @alecks)<br>
   <strong>Contact:</strong> <a href="mailto:me@alecks.dev">me@alecks.dev</a><br>
-  <strong>Last updated:</strong> 24 October 2026
+  <strong>Last updated:</strong> 28 November 2026
 </div>
 
-<p>This policy explains what information ugcord collects, how it is used, where it is stored, and what rights you have. ugcord is a small, privately run community server operated by ugdc (&ldquo;we&rdquo;, &ldquo;us&rdquo;).</p>
+<p>ugcord is a small, privately run community server operated by ugnet (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers what we collect, how we use it, and your rights.</p>
 
-<hr>
+<h2>1. Who we are</h2>
+<p>ugcord runs on our own hardware in Perth, Western Australia. All traffic, including voice and video, is routed through a dedicated server rented from GSL, which forwards it to our servers. No one else has administrative access to our servers or their data.</p>
 
-<h2>1. Who runs this instance</h2>
-<p>ugcord is self-hosted and operated by ugdc, which is run by @alecks. It runs on privately owned hardware and infrastructure in Perth, Western Australia. It is not hosted on a third-party cloud provider, and no other person or organization has administrative access to the server or its data.</p>
-
-<h2>2. Information we collect</h2>
-
-<p class="sub">Account information</p>
+<h2>2. What we collect</h2>
 <ul>
-  <li>Username and display name</li>
-  <li>Email address (used for sign-in, verification and account recovery)</li>
-  <li>Password, stored only as a salted hash (we cannot see your actual password)</li>
-  <li>Profile details you choose to add, such as an avatar, banner or bio</li>
+  <li><strong>Account:</strong> username, display name, email, password (stored as a salted hash), and any profile details you add.</li>
+  <li><strong>Content:</strong> messages (including DMs), files and attachments, reactions, and server settings you create.</li>
+  <li><strong>Technical:</strong> IP addresses, timestamps, device/browser info, session tokens, and server logs.</li>
+</ul>
+<p>Voice and video are <strong>not recorded or stored</strong>.</p>
+
+<h2>3. How we use it</h2>
+<p>To run and secure the service, handle reports and moderation, and contact you about your account. We don&rsquo;t sell your data, show ads, or train AI models on it.</p>
+
+<h2>4. Who can access it</h2>
+<p>Only the operator (@alecks). We access message content or files <strong>only for moderation and safety</strong>, such as reviewing a report or fixing a technical problem, never out of curiosity.</p>
+<p>Messages are not end-to-end encrypted, so they are technically readable by the operator in the database.</p>
+
+<h2>5. Sharing</h2>
+<p>We only disclose information if required by Australian law or a valid legal request, to protect someone&rsquo;s safety or report serious crime (including child exploitation), or if you ask us to.</p>
+<p><strong>GSL:</strong> traffic, including IP addresses, message content and live voice and video, passes through the GSL-hosted server in transit. We administer it. GSL provides the hardware and network. Nothing is stored on it.</p>
+<p>We use no third-party analytics or advertising. Links and embeds posted by users may cause your browser to contact external sites.</p>
+
+<h2>6. Storage and security</h2>
+<p>Accounts, messages and files are stored in Perth. We use firewalls, access controls, VLAN segmentation, SSH login alerts, and local and offsite backups (a private location, not public cloud). No system is perfectly secure. If a breach is likely to cause you serious harm, we will notify affected users.</p>
+
+<h2>7. Retention</h2>
+<ul>
+  <li><strong>Account and content:</strong> kept while your account is active.</li>
+  <li><strong>Deleted messages and files:</strong> removed immediately, and from backups within 7&ndash;14 days.</li>
+  <li><strong>Logs (including IPs):</strong> about 30 days.</li>
+  <li><strong>Deleted accounts:</strong> erased within 30 days of a request, except limited data needed for an ongoing abuse or legal matter.</li>
 </ul>
 
-<p class="sub">Content you create</p>
-<ul>
-  <li>Messages, including direct messages and group messages</li>
-  <li>Files, images and other attachments you upload</li>
-  <li>Reactions, edits, and other activity within the app</li>
-  <li>Server, channel and role settings you create</li>
-</ul>
+<h2>8. Your rights</h2>
+<p>Email <a href="mailto:me@alecks.dev">me@alecks.dev</a> to access, correct, export or delete your data. We may verify your identity and aim to reply within 30 days.</p>
+<p>Many small operators are exempt from the <em>Privacy Act 1988</em>, but we follow its spirit anyway. If you&rsquo;re in the EU or UK, you may have additional rights under local law.</p>
 
-<p class="sub">Technical information</p>
-<ul>
-  <li>IP addresses and timestamps associated with logins and requests</li>
-  <li>Device or browser information (such as user agent) sent when you connect</li>
-  <li>Session tokens that keep you signed in</li>
-  <li>Server logs used to diagnose problems and prevent abuse</li>
-</ul>
+<h2>9. Children and cookies</h2>
+<p>You must be at least 16. We don&rsquo;t knowingly collect data from younger users and will remove their accounts. We only use cookies and local storage needed for the service to work (such as session tokens), with no advertising or cross-site tracking.</p>
 
-<p class="sub">Voice and video</p>
-<p>Real-time voice and video are transmitted between participants and are <strong>not recorded or stored</strong> by this instance.</p>
+<h2>10. Changes and contact</h2>
+<p>We may update this policy and will announce significant changes on the instance. Questions: <strong>ugnet (@alecks)</strong>, <a href="mailto:me@alecks.dev">me@alecks.dev</a>, Perth, Western Australia.</p>
 
-<h2>3. How we use your information</h2>
-<ul>
-  <li>To provide and operate the service (authentication, delivering messages, storing uploads)</li>
-  <li>To keep the instance secure and prevent spam, abuse and unauthorized access</li>
-  <li>To investigate reports and moderate content where necessary</li>
-  <li>To contact you about your account or important changes to the service</li>
-  <li>To troubleshoot and maintain the server</li>
-</ul>
-<p>Your information is <strong>not</strong> used for advertising, profiling, analytics sold to others, or training AI models.</p>
-
-<h2>4. Who can access your data</h2>
-<p>Only the operator (@alecks) has access to the server and its data. We will access message content, files or account data <strong>only for moderation and safety purposes</strong>, such as reviewing a report of abuse, illegal content or a rule violation, or resolving a technical problem affecting your account. We do not browse private conversations out of curiosity.</p>
-<p>Messages are stored on the server so they can sync between your devices. They are not end-to-end encrypted, so they are technically readable by anyone with access to the backend database. That access is limited to the operator and used only as described above.</p>
-
-<h2>5. Sharing and disclosure</h2>
-<p>We do not sell, rent or trade your personal information. We will only disclose information if:</p>
-<ul>
-  <li>required to do so by Australian law, a court order or a valid legal request;</li>
-  <li>necessary to protect the safety of a person, or to report suspected child exploitation or other serious criminal activity to the appropriate authorities; or</li>
-  <li>you ask us to (for example, a data export).</li>
-</ul>
-<p><strong>Third parties:</strong> This instance does not use third-party analytics or advertising services. Some features may involve third parties you or other users interact with, for example if a user posts a link or embed to an external site, your browser may contact that site when it loads.</p>
-<p>While we depend on our upstream network provider for connectivity, data is e2e encrypted between ugdc servers and your client in transit meaning no third party can intercept or read that data.</p>
-
-<h2>6. Data storage, location and security</h2>
-<p>Data is stored on hardware physically located in Perth, Western Australia. We take reasonable steps to protect it including backups, strict firewalls and access controls, VLAN segmentation and SSH login alerts.</p>
-<p><strong>Backups:</strong> We keep local and offsite backups. Offsite backups are stored at another privately owned location, not on public cloud.</p>
-<p>No system is perfectly secure, and we cannot guarantee absolute security. If we become aware of a breach that is likely to cause you serious harm, we will notify affected users as soon as reasonably possible.</p>
-
-<h2>7. How long we keep your data</h2>
-<ul>
-  <li><strong>Account information and content:</strong> kept while your account is active.</li>
-  <li><strong>Deleted messages and files:</strong> removed from the live system when you delete them, and from backups when those backups rotate out (every 7&ndash;14 days).</li>
-  <li><strong>Server logs (including IP addresses):</strong> kept for approximately 30 days.</li>
-  <li><strong>Deleted accounts:</strong> your account data is deleted within 30 days of a deletion request, except where we must retain limited information to deal with an ongoing abuse or legal matter.</li>
-</ul>
-
-<h2>8. Your rights and choices</h2>
-<p>You can ask us at any time to:</p>
-<ul>
-  <li>tell you what personal information we hold about you;</li>
-  <li>give you a copy of it;</li>
-  <li>correct anything that is inaccurate;</li>
-  <li>delete your account and associated personal information.</li>
-</ul>
-<p>To make a request, email <a href="mailto:me@alecks.dev">me@alecks.dev</a>. We may need to confirm your identity first. We will aim to respond within 30 days.</p>
-<p>Under Australian law (the <em>Privacy Act 1988</em>), many small operators are exempt from the Australian Privacy Principles. This policy is provided voluntarily as a commitment to handle your information responsibly, and we intend to follow its spirit regardless. If you are located elsewhere (for example, in the European Union or United Kingdom), you may have additional rights under your local law, and you can contact us to exercise them.</p>
-
-<h2>9. Children</h2>
-<p>This instance is intended for users who are at least 16 years old. We do not knowingly collect personal information from anyone under that age. If you believe a younger person has created an account, please contact us and we will remove it.</p>
-
-<h2>10. Cookies and local storage</h2>
-<p>This instance uses only what is needed for the service to work, such as session tokens and settings stored in your browser or app. It does not use advertising or cross-site tracking cookies.</p>
-
-<h2>11. Changes to this policy</h2>
-<p>We may update this policy from time to time. The &ldquo;Last updated&rdquo; date at the top will change when we do, and we will let users know of significant changes through an announcement on the instance.</p>
-
-<h2>12. Contact</h2>
-<p>Questions, requests or concerns about this policy or your data:</p>
-<p>
-  <strong>Operator:</strong> ugdc (@alecks)<br>
-  <strong>Email:</strong> <a href="mailto:me@alecks.dev">me@alecks.dev</a><br>
-  <strong>Location:</strong> Perth, Western Australia
-</p>
-
-<footer>ugcord &middot; operated by ugdc &middot; Perth, Western Australia &middot; <a href="/terms.html">Terms of Service</a></footer>
+<footer>ugcord &middot; operated by ugnet &middot; Perth, Western Australia &middot; <a href="/terms">Terms of Service</a></footer>
 
 </main>
 </body>
